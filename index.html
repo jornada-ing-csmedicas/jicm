@@ -96,32 +96,32 @@
   @media(max-width:600px){.faculties{flex-direction:column;align-items:flex-start;gap:4px}.faculties i{display:none}}
 
   /* Pósters */
-  .poster-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;margin-top:34px}
-  @media(max-width:860px){.poster-grid{grid-template-columns:1fr}}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:26px}
-  .card h3{font-size:1.02rem;margin-bottom:12px}
-  .card + .card{margin-top:20px}
-  .ejes{list-style:none;display:flex;flex-direction:column;gap:8px}
-  .ejes li{padding:10px 14px;background:var(--teal-soft);border-radius:6px;font-weight:500;font-size:.95rem}
-  .ejes li.trans{background:#fff1e4;color:var(--orange-dark)}
-  .ejes li.trans small{font-weight:600}
-  .checks{list-style:none;font-size:.94rem;color:var(--ink)}
-  .checks li{padding:6px 0 6px 24px;position:relative;border-top:1px solid var(--line)}
-  .checks li:first-child{border-top:none}
-  .checks li::before{content:"✓";position:absolute;left:2px;color:var(--teal);font-weight:700}
-  .timeline{list-style:none;position:relative;padding-left:22px}
-  .timeline::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;background:var(--line)}
-  .timeline li{position:relative;padding:8px 0}
-  .timeline li::before{content:"";position:absolute;left:-22px;top:15px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--teal)}
-  .timeline li.hl::before{background:var(--orange);border-color:var(--orange)}
-  .timeline b{display:block;font-size:.95rem;color:var(--navy)}
-  .timeline span{font-size:.9rem;color:var(--muted)}
-  .criteria{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .criteria div{border-left:3px solid var(--orange);padding:4px 0 4px 12px;font-size:.9rem;color:var(--muted)}
-  .criteria b{display:block;color:var(--navy);font-size:.95rem}
-  .poster-cta{margin-top:34px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:var(--navy);color:#fff;border-radius:10px;padding:26px 28px}
-  .poster-cta p{flex:1;min-width:240px}
-  .poster-cta p b{font-size:1.1rem}
+  .g-fing{background:var(--teal)} .g-facimed{background:var(--orange)} .g-usach{background:var(--navy)} .g-ext{background:#9aa9b6}
+  .pstats{margin-top:28px}
+  .pbar{display:flex;height:10px;border-radius:99px;overflow:hidden;gap:2px;max-width:560px}
+  .pbar i{display:block}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .chip{font:inherit;font-size:.85rem;font-weight:600;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:7px}
+  .chip em{font-style:normal;color:var(--muted);font-weight:500}
+  .chip .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+  .chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+  .chip.on em{color:#cfdbe5}
+  .plist{list-style:none;counter-reset:p;margin-top:24px;display:grid;grid-template-columns:1fr 1fr;column-gap:32px}
+  @media(max-width:860px){.plist{grid-template-columns:1fr}}
+  .plist li{counter-increment:p;position:relative;padding:12px 0 12px 44px;border-top:1px solid var(--line)}
+  .plist li::before{content:counter(p,decimal-leading-zero);position:absolute;left:0;top:13px;font-weight:700;font-size:.8rem;color:#fff;
+    width:30px;height:22px;border-radius:5px;display:flex;align-items:center;justify-content:center;background:var(--teal)}
+  .plist li[data-g="facimed"]::before{background:var(--orange)} .plist li[data-g="usach"]::before{background:var(--navy)} .plist li[data-g="ext"]::before{background:#9aa9b6}
+  .plist b{display:block;font-weight:600;font-size:.92rem;line-height:1.35;color:var(--ink)}
+  .plist span{display:block;font-size:.82rem;color:var(--muted);margin-top:3px}
+  .plist.collapsed li:nth-child(n+7){display:none}
+  .plist.filtered li{display:none} .plist.filtered li.show{display:block}
+  .pmore{font:inherit;font-weight:700;font-size:.92rem;color:var(--teal);background:none;border:none;padding:14px 0 0;cursor:pointer}
+  .pinfo{margin-top:36px;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:10px;padding:24px 26px;max-width:760px}
+  .pinfo h3{font-size:1.02rem;margin-bottom:10px}
+  .pinfo .checks li{color:var(--muted)} .pinfo .checks b{color:var(--ink)}
+  .pnums{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+  .pnums span{font-size:.75rem;font-weight:600;padding:2px 9px;border-radius:99px;color:#fff}
 
   /* Lugar */
   .two{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start}
@@ -224,13 +224,13 @@
     <h1>Primera Jornada de Ingeniería y Ciencias Médicas</h1>
     <p class="tagline">¿Tu investigación une ingeniería y salud?<small>Queremos conocerla.</small></p>
     <a class="btn btn-orange" href="#inscripcion">Inscríbete</a>
-    <a class="btn btn-outline" href="#posters">Convocatoria a pósters</a>
+    <a class="btn btn-outline" href="#posters">Pósters seleccionados</a>
   </div>
   <div class="datebar">
     <div class="wrap">
       <strong>MARTES 15 DE DICIEMBRE 2026</strong>
       <span>Auditorio de Ingeniería Industrial, Usach</span>
-      <span class="deadline">Resúmenes hasta el lunes 30 de noviembre</span>
+      <span class="deadline">32 pósters seleccionados · sesión 16:30</span>
     </div>
   </div>
 </header>
@@ -300,7 +300,9 @@
         <div class="item break"><time>16:20</time><div><strong>Café</strong></div></div>
         <div class="item"><time>16:30</time><div>
           <strong>Presentación de pósters y networking</strong>
-          <span class="sub"><a class="link" href="#posters">Postula tu trabajo ↓</a></span>
+          <span class="sub">32 trabajos en el hall de Ingeniería Industrial</span>
+          <span class="pnums"><span class="g-fing">18 Ingeniería</span><span class="g-facimed">7 Ciencias Médicas</span><span class="g-usach">2 otras fac.</span><span class="g-ext">5 externos</span></span>
+          <span class="sub"><a class="link" href="#posters" data-open-posters>Ver pósters seleccionados ↓</a></span>
         </div></div>
         <div class="item"><time>17:30</time><div><strong>Cierre</strong></div></div>
       </div>
@@ -326,82 +328,59 @@
 
 <section id="posters">
   <div class="wrap">
-    <p class="kicker">Convocatoria abierta</p>
-    <h2>Convocatoria a pósters</h2>
-    <p class="lead">
-      Invitamos a estudiantes de pre y postgrado, investigadoras, investigadores y académicos de las facultades de
-      Ingeniería y de Ciencias Médicas de la Usach, y de otras instituciones, a presentar trabajos que vinculen
-      ingeniería y salud. Se aceptan trabajos concluidos o en desarrollo: proyectos de investigación, memorias, tesis,
-      innovaciones, prototipos y propuestas. <strong>Se valoran especialmente los trabajos con autores de ambas facultades.</strong>
-    </p>
+    <p class="kicker">Sesión de pósters · 16:30</p>
+    <h2>Pósters seleccionados</h2>
+    <p class="lead">32 trabajos fueron seleccionados entre 90 postulaciones para presentarse el martes 15 de diciembre en el hall del edificio de Ingeniería Industrial.</p>
 
-    <div class="poster-grid">
-      <div>
-        <div class="card">
-          <h3>Ejes temáticos</h3>
-          <ul class="ejes">
-            <li>Dispositivos y tecnologías biomédicas</li>
-            <li>Datos, inteligencia artificial y salud digital</li>
-            <li>Gestión hospitalaria y sistemas de salud</li>
-            <li>Equidad, acceso y políticas públicas basadas en evidencia</li>
-            <li>Otros temas en la intersección entre ingeniería y salud</li>
-          </ul>
-          <p class="note" style="margin-top:12px">La contribución a la equidad y al acceso a la salud se valora en todos los ejes.</p>
-        </div>
-        <div class="card">
-          <h3>Resumen</h3>
-          <ul class="checks">
-            <li>Máximo 300 palabras, en español (sin contar título, autores ni palabras clave)</li>
-            <li>Estructura sugerida: contexto y objetivo, metodología, resultados o avances, y conclusiones y relevancia</li>
-            <li>Entre 3 y 5 palabras clave</li>
-            <li>Al final, indicar la relevancia del trabajo para la relación entre ingeniería y salud</li>
-            <li>Cada postulación tiene un autor/a responsable que presenta el póster; estudiantes deben indicar profesor/a guía</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Evaluación</h3>
-          <p class="sub" style="color:var(--muted);font-size:.92rem;margin-bottom:14px">Un comité con integrantes de ambas facultades evaluará cada resumen de 1 a 5 en cuatro criterios:</p>
-          <div class="criteria">
-            <div><b>Pertinencia</b>Vínculo con ingeniería y salud</div>
-            <div><b>Claridad</b>Comprensible para personas de otra disciplina</div>
-            <div><b>Rigor</b>Coherencia entre objetivo, metodología y resultados</div>
-            <div><b>Aporte</b>Novedad o impacto, incluida la contribución a la equidad y el acceso</div>
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <div class="card">
-          <h3>Fechas importantes</h3>
-          <ul class="timeline">
-            <li><b>Viernes 30 de octubre</b><span>Apertura de la convocatoria</span></li>
-            <li class="hl"><b>Lunes 30 de noviembre, 23:59 hrs</b><span>Cierre de recepción de resúmenes</span></li>
-            <li><b>1 al 4 de diciembre</b><span>Evaluación</span></li>
-            <li><b>Lunes 7 de diciembre</b><span>Comunicación de resultados</span></li>
-            <li><b>Viernes 11 de diciembre</b><span>Plazo para enviar el póster final</span></li>
-            <li class="hl"><b>Martes 15 de diciembre</b><span>Sesión de pósters, Auditorio de Ingeniería Industrial</span></li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>El póster</h3>
-          <ul class="checks">
-            <li><b>Tamaño A1 vertical: 59,4 × 84,1 cm</b> (se exhibirá en atriles de 63 cm de ancho)</li>
-            <li>Plantilla se entrega junto con los resultados</li>
-            <li>Impresión a cargo de cada autor/a</li>
-            <li>Al menos un autor/a debe presentar durante la sesión</li>
-            <li>Certificado de participación para quienes presenten</li>
-          </ul>
-        </div>
-        <div class="card">
-          <h3>Autorizaciones</h3>
-          <p style="color:var(--muted);font-size:.9rem">Los autores conservan la propiedad intelectual de sus trabajos. Al postular, autorizan la difusión del título, autores y resumen en los materiales del evento, y el registro fotográfico de la sesión de pósters.</p>
-        </div>
-      </div>
+    <div class="pstats">
+      <div class="pbar" aria-hidden="true"><i class="g-fing" style="flex:18" title="Ingeniería: 18"></i><i class="g-facimed" style="flex:7" title="Ciencias Médicas: 7"></i><i class="g-usach" style="flex:2" title="Otras facultades Usach: 2"></i><i class="g-ext" style="flex:5" title="Otras instituciones: 5"></i></div>
+      <div class="chips" role="group" aria-label="Filtrar pósters"><button type="button" class="chip on" data-f="all">Todos <em>32</em></button><button type="button" class="chip" data-f="fing"><i class="dot g-fing"></i>Ingeniería <em>18</em></button><button type="button" class="chip" data-f="facimed"><i class="dot g-facimed"></i>Ciencias Médicas <em>7</em></button><button type="button" class="chip" data-f="usach"><i class="dot g-usach"></i>Otras facultades Usach <em>2</em></button><button type="button" class="chip" data-f="ext"><i class="dot g-ext"></i>Otras instituciones <em>5</em></button></div>
     </div>
 
-    <div class="poster-cta">
-      <p><b>Postula antes del lunes 30 de noviembre</b><br>Las postulaciones se reciben solo a través del formulario en línea. Recibirás una copia de tus respuestas como comprobante.</p>
-      <a class="btn btn-orange" href="https://forms.gle/R5i2Q4PycWHBi9if8" target="_blank" rel="noopener">Ir al formulario</a>
+    <ol class="plist collapsed" id="plist">
+          <li data-g="fing"><b>Adhesión célula–célula en melanoma B16 mediante aspiración dual con micropipeta y modelado visco-hiperelástico</b><span>Ignacio Quezada · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Alerta anticipada de hipoglucemia mediante predicción temporal con inteligencia artificial y evaluación cuántica</b><span>Bruno Carrasco · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Análisis comparativo de la complejidad multiescala en la variabilidad de la frecuencia cardíaca de personas con enfermedad de Parkinson y controles sanos</b><span>Eduardo Ignacio Berríos Farías · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Análisis de reingresos hospitalarios mediante selección de variables sobre datos GRD</b><span>Javiera Danitza Lamilla Guajardo · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="ext"><b>Asociación entre radiómica de tomografía computarizada y fragmentómica del ADN libre circulante para la predicción de malignidad en nódulos pulmonares</b><span>Robinson Darío Moreno Martínez · Universidad de Valparaíso</span></li>
+          <li data-g="fing"><b>Biomarcadores de control postural en el deterioro cognitivo leve: una comparación multitecnológica</b><span>Fernanda Antonia Pérez Aguirre · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Caracterización computacional de diagnósticos reumatológicos en hospitales chilenos usando atributos GRD y aprendizaje automático</b><span>Diego Alonso Oliva López · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Caracterización de pacientes con trastornos mentales y del comportamiento en Chile mediante análisis de datos de Grupos Relacionados por el Diagnóstico</b><span>Aldo Francisco Castillo Pezzani · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Caracterización Electroquímica y Difusión Iónica Trans-Interfacial en Hidrogeles Dopados Con NaCl</b><span>Valentina Fernanda Noriega Muñoz · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="ext"><b>Caracterización espacio-temporal de la isquemia hepática mediante morfometría y radiómica celular</b><span>Nicolás Alejandro Díaz Valenzuela · Universidad de Valparaíso</span></li>
+          <li data-g="fing"><b>Comparación de modelos matemáticos para estimar la composición de ácidos grasos a partir de espectros de ¹H-MRS en modelos preclínicos de MAFLD</b><span>Daniela Beatriz Pacheco Moreno · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="ext"><b>Deep Learning para segmentar el tumor pancreático en tomografía computarizada: ¿qué determina realmente su rendimiento?</b><span>Elizabeth Andrea Pellegrini Maldonado · Universidad de Valparaíso</span></li>
+          <li data-g="usach"><b>Desarrollo de hidrogeles bioactivos con actividad antibacteriana a partir de recursos naturales chilenos con potencial uso para el tratamiento de heridas crónicas</b><span>Alejandro Enrique Ramón Cament Riveros · Facultad de Química y Biología, Usach</span></li>
+          <li data-g="ext"><b>Descarbonización energética y contaminación atmosférica por PM₂.₅ en Chile: proyecciones al 2050 y beneficios potenciales para la salud pública</b><span>Carola Andrea Montecino Bacigalupo · Universidad de las Américas</span></li>
+          <li data-g="fing"><b>Detección de depresión a partir de marcadores faciales mediante inteligencia artificial: alcances y límites de los datos no controlados</b><span>Lukas Ignacio Opazo Luque · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Determinación de la rigidez de las fibras de colágeno del tejido arterial bajo hipoxia hipobárica intermitente mediante caracterización estructural y modelación constitutiva</b><span>Cristian Matías Catrilef Pozo · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="facimed"><b>Diagnóstico de necesidades sobre cuidados de personas mayores, desde la perspectiva de personas cuidadoras, para orientar requerimientos de Ingeniería Software para apoyar el trabajo de cuidados</b><span>Monica Palacios Tolvett · Facultad de Ciencias Médicas, Usach</span></li>
+          <li data-g="usach"><b>Difusión de innovaciones tecnológicas en el sistema público de salud chileno. Estudio de un caso: cirugía laparoscópica vs. laparotómica en apendicitis aguda</b><span>Rocío Montserrat Venegas Muñoz · Facultad de Ciencia, Usach</span></li>
+          <li data-g="fing"><b>Diseño y especificación de un sistema de generación y gestión de fichas clínicas digitales en el Centro de Simulación Clínica de la USACH</b><span>Sofia Caceres Silva · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Diseño, fabricación y caracterización electromecánica de un sensor blando basado en un fluido iónico</b><span>Samantha Sepulveda Galleguillos · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>EutimiApp: Aplicación móvil para la captura de marcadores digitales activos y pasivos asociados a cambios de ánimo en personas con Trastorno Bipolar</b><span>Daniel Mariano Gacitúa Vásquez · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Evaluación de la autorregulación cerebral mediante TFA en sujetos sanos y pacientes con Parkinson</b><span>Diego Andres Tapia Montenegro · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="ext"><b>Exploración de segmentación de la vasculatura intracraneal mediante aprendizaje auto-supervisado multimodal en espacio latente</b><span>Maximiliano Antonio Gaete Pizarro · Universidad de Valparaíso</span></li>
+          <li data-g="facimed"><b>Integración de sensores inerciales de smartphone en la Short Physical Performance Battery (SPPB) para la evaluación de la capacidad locomotriz en personas mayores</b><span>Jason Burgess Morales · Facultad de Ciencias Médicas, Usach</span></li>
+          <li data-g="facimed"><b>La rigidez de la matriz extracelular regula la arquitectura y dinámica de la migración celular colectiva</b><span>Patricio Andrés Canales Salgado · Facultad de Ciencias Médicas, Usach</span></li>
+          <li data-g="fing"><b>Microencapsulación de isotiocianatos: Una estrategia de ingeniería para potenciar su uso como ingrediente promotor de la salud</b><span>Yipsy Arozarena Sariol · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="fing"><b>Modelación matemática de la trombogenesis en la orejuela izquierda</b><span>Gonzalo Enrique Salfate Maldonado · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="facimed"><b>Secuenciación por nanoporos de amplicones para la identificación de polimorfismos en BCL11A y HBS1L-MYB</b><span>Maite Sofía Dretcher Bittner · Facultad de Ciencias Médicas, Usach</span></li>
+          <li data-g="fing"><b>Simulación computacional y modelos predictivos para controlar el tamaño de microgotas de alginato en un breast-on-a-chip</b><span>Enzo Brito · Facultad de Ingeniería, Usach</span></li>
+          <li data-g="facimed"><b>Soporte ecográfico impreso en 3D: confiabilidad inter-evaluador en la dilatación mediada por flujo</b><span>Francisco Morales Acuña · Facultad de Ciencias Médicas, Usach</span></li>
+          <li data-g="facimed"><b>Tejido esofágico y Melatonina: una evaluación integrada de la biomecánica y la microestructura en corderos recién nacidos</b><span>Carlos Godoy Guzman · Facultad de Ciencias Médicas, Usach</span></li>
+          <li data-g="facimed"><b>XaviorMED: una plataforma integral y personalizada que acompaña a cada estudiante en su preparación del EUNACOM, diseñada para abarcar todo el temario</b><span>Antonia Andrea Zamorano Rodríguez · Facultad de Ciencias Médicas, Usach</span></li>
+    </ol>
+    <button type="button" class="pmore" id="pmore" aria-controls="plist" aria-expanded="false">Ver los 32 pósters ↓</button>
+
+    <div class="pinfo">
+      <h3>Para quienes presentan</h3>
+      <ul class="checks">
+        <li><b>Formato A1 vertical</b> (59,4 × 84,1 cm). La impresión es responsabilidad de cada equipo.</li>
+        <li><b>No es necesario enviar el póster con anticipación:</b> llega con tu póster impreso el martes 15 y te indicaremos dónde ubicarlo en el hall.</li>
+        <li>Al menos un autor o autora debe presentar durante la sesión de las 16:30.</li>
+        <li>Quienes presenten recibirán un certificado de participación.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -508,5 +487,25 @@
   </div>
 </footer>
 
+
+<script>
+(function(){
+  var list=document.getElementById('plist'), more=document.getElementById('pmore');
+  if(!list) return;
+  function expand(){list.classList.remove('collapsed');more.hidden=true;more.setAttribute('aria-expanded','true');}
+  more.addEventListener('click',expand);
+  document.querySelectorAll('[data-open-posters]').forEach(function(a){a.addEventListener('click',expand);});
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');x.setAttribute('aria-pressed','false');});
+      c.classList.add('on');c.setAttribute('aria-pressed','true');
+      var f=c.getAttribute('data-f');
+      if(f==='all'){list.classList.remove('filtered');}
+      else{expand();list.classList.add('filtered');
+        list.querySelectorAll('li').forEach(function(li){li.classList.toggle('show',li.getAttribute('data-g')===f);});}
+    });
+  });
+})();
+</script>
 </body>
 </html>
