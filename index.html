@@ -139,6 +139,9 @@
   /* Logos */
   .lockup{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-bottom:30px}
   .lockup img.usach{height:74px;width:auto}
+  .lockup img.joint{height:80px;width:auto;max-width:100%}
+  .logos img.joint{height:84px;max-width:100%}
+  @media(max-width:600px){.lockup img.joint,.logos img.joint{height:auto}}
   .lockup .sep{width:2px;height:58px;background:var(--orange)}
   .fac{font-family:Oswald,sans-serif;color:var(--teal);text-transform:uppercase;line-height:1.02}
   .fac small{display:block;font-weight:300;font-size:1.05rem;letter-spacing:.01em}
@@ -221,11 +224,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="lockup">
-      <img class="usach" src="img/usach.png" alt="Universidad de Santiago de Chile">
-      <span class="sep"></span>
-      <div class="fac"><small>Facultad de</small><b>Ingeniería</b></div>
-      <span class="sep"></span>
-      <div class="fac"><small>Facultad de</small><b>Ciencias Médicas</b></div>
+      <img class="joint" src="img/usach-fing-facimed.png" alt="Universidad de Santiago de Chile · Facultad de Ingeniería · Facultad de Ciencias Médicas">
     </div>
     <h1>Primera Jornada de Ingeniería y Ciencias Médicas</h1>
     <p class="tagline">¿Tu investigación une ingeniería y salud?<small>Queremos conocerla.</small></p>
@@ -453,9 +452,7 @@
       </div>
     </div>
     <div class="logos">
-      <img src="img/usach.png" alt="Universidad de Santiago de Chile">
-      <div class="fac"><small>Facultad de</small><b>Ingeniería</b></div>
-      <div class="fac"><small>Facultad de</small><b>Ciencias Médicas</b></div>
+      <img class="joint" src="img/usach-fing-facimed.png" alt="Universidad de Santiago de Chile · Facultad de Ingeniería · Facultad de Ciencias Médicas">
       <img src="img/biomedica.png" alt="Ingeniería Civil Biomédica Usach">
       <img src="img/medicina.png" alt="Escuela de Medicina Usach">
       <img class="cibap" src="img/cibap.png" alt="CIBAP, Facultad de Ciencias Médicas Usach">
