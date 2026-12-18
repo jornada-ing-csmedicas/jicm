@@ -198,6 +198,37 @@
   .person.mod .photo.pp{box-shadow:0 0 0 2px var(--orange)}
   .person .photo.pp img{margin:0}
 
+  /* Post-jornada */
+  .thanks{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+  @media(max-width:860px){.thanks{grid-template-columns:1fr}}
+  .thanks .lead{margin-bottom:16px}
+  .qrbox{display:flex;flex-direction:column;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;text-decoration:none;box-shadow:0 10px 30px rgba(14,58,92,.08)}
+  .qrbox img{width:100%;max-width:260px;height:auto}
+  .qrbox span{font-weight:600;color:var(--navy);font-size:.92rem}
+  .social{display:flex;flex-wrap:wrap;gap:10px}
+  .social .kicker{width:100%}
+  .ig{display:inline-flex;gap:10px;align-items:center;text-decoration:none;font-weight:600;font-size:.9rem;color:var(--navy);border:1.5px solid var(--line);border-radius:99px;padding:8px 16px;background:#fff}
+  .ig:hover{border-color:var(--orange)}
+  .winners{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
+  @media(max-width:860px){.winners{grid-template-columns:1fr}}
+  .winner{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .winner img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .winner>div{padding:22px 24px}
+  .winner h3{font-size:1.05rem;line-height:1.35;margin:10px 0 10px}
+  .winner .au{font-size:.9rem;color:var(--ink)}
+  .winner .au strong{color:var(--navy)}
+  .winner .aff{font-size:.85rem;color:var(--muted);margin-top:4px}
+  .wtag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--orange);color:#fff;border-radius:4px;padding:2px 7px;margin-right:6px;vertical-align:2px}
+  .wtag.big{font-size:.74rem;padding:4px 10px}
+  .plist li.win{background:linear-gradient(90deg,#fff4e8,transparent 70%)}
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+  @media(max-width:720px){.gallery{grid-template-columns:1fr 1fr}}
+  .gallery a{display:block;border-radius:10px;overflow:hidden}
+  .gallery img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;transition:transform .3s}
+  .gallery a:hover img{transform:scale(1.03)}
+  .teamphoto{margin:26px 0 8px;border-radius:14px;overflow:hidden;max-width:900px}
+  .teamphoto img{width:100%;display:block}
+
   footer{background:var(--navy);color:#cfdbe5;padding:40px 0;font-size:.9rem}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
   footer a{color:#fff;font-weight:600}
@@ -209,14 +240,15 @@
   <div class="wrap">
     <a class="brand" href="#">JICM<span>·</span>USACH</a>
     <ul>
+      <li><a href="#premios">Premios</a></li>
+      <li><a href="#galeria">Fotos</a></li>
       <li><a href="#jornada">La jornada</a></li>
       <li><a href="#programa">Programa</a></li>
       <li><a href="#panel">Panel</a></li>
       <li><a href="#posters">Pósters</a></li>
       <li><a href="#organizacion">Organización</a></li>
       <li><a href="#lugar">Lugar</a></li>
-      <li><a href="#inscripcion">Inscripción</a></li>
-      <li><a class="nav-cta" href="#programa">Ver programa</a></li>
+      <li><a class="nav-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfUteCj6Cr7DeNjCjVa8w-ZcriG8eNydonBL9rwlsuFPCYrJQ/viewform" target="_blank" rel="noopener">Encuesta</a></li>
     </ul>
   </div>
 </nav>
@@ -227,18 +259,86 @@
       <img class="joint" src="img/usach-fing-facimed.png" alt="Universidad de Santiago de Chile · Facultad de Ingeniería · Facultad de Ciencias Médicas">
     </div>
     <h1>Primera Jornada de Ingeniería y Ciencias Médicas</h1>
-    <p class="tagline">¿Tu investigación une ingeniería y salud?<small>Queremos conocerla.</small></p>
-    <a class="btn btn-orange" href="#programa">Ver programa</a>
-    <a class="btn btn-outline" href="#posters">Pósters seleccionados</a>
+    <p class="tagline">¡Gracias por participar!<small>Cuéntanos cómo te fue en la Jornada.</small></p>
+    <a class="btn btn-orange" href="https://docs.google.com/forms/d/e/1FAIpQLSfUteCj6Cr7DeNjCjVa8w-ZcriG8eNydonBL9rwlsuFPCYrJQ/viewform" target="_blank" rel="noopener">Responder la encuesta</a>
+    <a class="btn btn-outline" href="#premios">Pósters premiados</a>
   </div>
   <div class="datebar">
     <div class="wrap">
       <strong>MARTES 15 DE DICIEMBRE 2026</strong>
       <span>Auditorio de Ingeniería Industrial, Usach</span>
-      <span class="deadline">32 pósters seleccionados · sesión 16:30</span>
+      <span class="deadline">¡Gracias por participar!</span>
     </div>
   </div>
 </header>
+
+<section id="gracias" class="alt">
+  <div class="wrap thanks">
+    <div>
+      <p class="kicker">Martes 15 de diciembre</p>
+      <h2>Gracias por ser parte de la Primera Jornada</h2>
+      <p class="lead">Gracias a quienes presentaron, conversaron en las mesas, mostraron sus pósters y se quedaron hasta el cierre.
+      Lo que surgió ese día es el punto de partida para seguir construyendo colaboraciones entre la ingeniería y las ciencias médicas en la Usach.</p>
+      <p class="lead">Tu opinión nos ayuda a preparar la segunda versión. Responder la encuesta toma menos de 3 minutos.</p>
+      <a class="btn btn-orange" href="https://docs.google.com/forms/d/e/1FAIpQLSfUteCj6Cr7DeNjCjVa8w-ZcriG8eNydonBL9rwlsuFPCYrJQ/viewform" target="_blank" rel="noopener">Responder la encuesta de salida</a>
+      <div class="social">
+        <p class="kicker" style="margin:30px 0 10px">La Jornada en redes</p>
+        <a class="ig" href="https://www.instagram.com/share/GBWKbZUkD" target="_blank" rel="noopener"><span>Ver publicación en Instagram</span>↗</a>
+        <a class="ig" href="https://www.instagram.com/share/Dhnh_UV4I" target="_blank" rel="noopener"><span>Ver publicación en Instagram</span>↗</a>
+      </div>
+    </div>
+    <a class="qrbox" href="https://docs.google.com/forms/d/e/1FAIpQLSfUteCj6Cr7DeNjCjVa8w-ZcriG8eNydonBL9rwlsuFPCYrJQ/viewform" target="_blank" rel="noopener">
+      <img src="img/jornada/qr-encuesta.png" alt="Código QR de la encuesta de salida">
+      <span>Escanea para responder la encuesta</span>
+    </a>
+  </div>
+</section>
+
+<section id="premios">
+  <div class="wrap">
+    <p class="kicker">Sesión de pósters</p>
+    <h2>Pósters premiados</h2>
+    <p class="lead">Entre los 32 trabajos presentados, el comité destacó estos dos pósters.</p>
+    <div class="winners">
+      <article class="winner">
+        <img src="img/jornada/premio-diaz.jpg" alt="Premiación de Nicolás Díaz Valenzuela" loading="lazy">
+        <div>
+          <span class="wtag big">Póster premiado</span>
+          <h3>Caracterización espacio-temporal de la isquemia hepática mediante morfometría y radiómica celular</h3>
+          <p class="au"><strong>Nicolás Díaz Valenzuela</strong>, Rolando Rebolledo, Claudio Córdova, Sebastián San Martín, Víctor Baeza, José Lillo</p>
+          <p class="aff">Universidad de Valparaíso</p>
+        </div>
+      </article>
+      <article class="winner">
+        <img src="img/jornada/premio-burgess.jpg" alt="Premiación de Jason Burgess Morales" loading="lazy">
+        <div>
+          <span class="wtag big">Póster premiado</span>
+          <h3>Integración de sensores inerciales de smartphone en la Short Physical Performance Battery (SPPB) para la evaluación de la capacidad locomotriz en personas mayores</h3>
+          <p class="au"><strong>Jason Burgess Morales</strong></p>
+          <p class="aff">Facultad de Ciencias Médicas, Usach</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="galeria" class="alt">
+  <div class="wrap">
+    <p class="kicker">Galería</p>
+    <h2>La Jornada en imágenes</h2>
+    <div class="gallery">
+        <a href="img/jornada/foto-01.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-01.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-02.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-02.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-03.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-03.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-04.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-04.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-06.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-06.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-07.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-07.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-08.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-08.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-09.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-09.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+        <a href="img/jornada/foto-10.jpg" target="_blank" rel="noopener"><img src="img/jornada/foto-10.jpg" alt="Fotografía de la Jornada" loading="lazy"></a>
+    </div>
+  </div>
+</section>
 
 <section id="jornada" class="alt">
   <div class="wrap">
@@ -353,7 +453,7 @@
           <li data-n="07" data-g="fing"><b>Caracterización computacional de diagnósticos reumatológicos en hospitales chilenos usando atributos GRD y aprendizaje automático</b><span class="au"><strong>Diego Oliva López</strong></span><span>Facultad de Ingeniería, Usach</span></li>
           <li data-n="08" data-g="fing"><b>Caracterización de pacientes con trastornos mentales y del comportamiento en Chile mediante análisis de datos de Grupos Relacionados por el Diagnóstico</b><span class="au"><strong>Aldo Castillo Pezzani</strong></span><span>Facultad de Ingeniería, Usach</span></li>
           <li data-n="09" data-g="fing"><b>Caracterización Electroquímica y Difusión Iónica Trans-Interfacial en Hidrogeles Dopados Con NaCl</b><span class="au"><strong>Valentina Noriega Muñoz</strong>, Diego Torres, Cristian Morales</span><span>Facultad de Ingeniería, Usach</span></li>
-          <li data-n="10" data-g="ext"><b>Caracterización espacio-temporal de la isquemia hepática mediante morfometría y radiómica celular</b><span class="au"><strong>Nicolás Díaz Valenzuela</strong>, Rolando Rebolledo, Claudio Córdova, Sebastián San Martín, Víctor Baeza, José Lillo</span><span>Universidad de Valparaíso</span></li>
+          <li class="win" data-n="10" data-g="ext"><b><span class="wtag">Premio</span>Caracterización espacio-temporal de la isquemia hepática mediante morfometría y radiómica celular</b><span class="au"><strong>Nicolás Díaz Valenzuela</strong>, Rolando Rebolledo, Claudio Córdova, Sebastián San Martín, Víctor Baeza, José Lillo</span><span>Universidad de Valparaíso</span></li>
           <li data-n="11" data-g="fing"><b>Comparación de modelos matemáticos para estimar la composición de ácidos grasos a partir de espectros de ¹H-MRS en modelos preclínicos de MAFLD</b><span class="au"><strong>Daniela Pacheco Moreno</strong>, Naiara Abarzúa</span><span>Facultad de Ingeniería, Usach</span></li>
           <li data-n="12" data-g="ext"><b>Deep Learning para segmentar el tumor pancreático en tomografía computarizada: ¿qué determina realmente su rendimiento?</b><span class="au">Elizabeth Pellegrini Maldonado, <strong>Esthefania Astargo</strong>, Robinson Moreno, Fernanda Figueroa, Sebastián Ibarra, Cecilia Besa, Paola Caprile, Leonel Muñoz, Juan-Pablo Lagunas, Steren Chabert, Nicole Roldán, Rodrigo Salas</span><span>Universidad de Valparaíso</span></li>
           <li data-n="13" data-g="usach"><b>Desarrollo de hidrogeles bioactivos con actividad antibacteriana a partir de recursos naturales chilenos con potencial uso para el tratamiento de heridas crónicas</b><span class="au"><strong>Alejandro Cament</strong>, Sofía Araya-Alfaro, Francesca Antonella Sepúlveda, Daniel Hachim, Rodrigo Muñoz-González, Juan Pablo Rodriguez, Andrés Mansilla, Giselle Ramos-González, Leslie Vargas-Saturno, Marcelo Ezquer, J. Andrés Ortiz</span><span>Facultad de Química y Biología, Usach</span></li>
@@ -367,7 +467,7 @@
           <li data-n="21" data-g="fing"><b>EutimiApp: Aplicación móvil para la captura de marcadores digitales activos y pasivos asociados a cambios de ánimo en personas con Trastorno Bipolar</b><span class="au"><strong>Daniel Gacitúa Vásquez</strong>, Felipe-Andrés Bello Robles</span><span>Facultad de Ingeniería, Usach</span></li>
           <li data-n="22" data-g="fing"><b>Evaluación de la autorregulación cerebral mediante TFA en sujetos sanos y pacientes con Parkinson</b><span class="au"><strong>Diego Tapia Montenegro</strong>, Felipe-Andrés Bello Robles</span><span>Facultad de Ingeniería, Usach</span></li>
           <li data-n="23" data-g="ext"><b>Exploración de segmentación de la vasculatura intracraneal mediante aprendizaje auto-supervisado multimodal en espacio latente</b><span class="au">Alan Boris Miranda Hernández, Hermes Javier Mora, David Ortiz Puerta, <strong>Maximiliano Gaete Pizarro</strong></span><span>Universidad de Valparaíso</span></li>
-          <li data-n="24" data-g="facimed"><b>Integración de sensores inerciales de smartphone en la Short Physical Performance Battery (SPPB) para la evaluación de la capacidad locomotriz en personas mayores</b><span class="au"><strong>Jason Burgess Morales</strong></span><span>Facultad de Ciencias Médicas, Usach</span></li>
+          <li class="win" data-n="24" data-g="facimed"><b><span class="wtag">Premio</span>Integración de sensores inerciales de smartphone en la Short Physical Performance Battery (SPPB) para la evaluación de la capacidad locomotriz en personas mayores</b><span class="au"><strong>Jason Burgess Morales</strong></span><span>Facultad de Ciencias Médicas, Usach</span></li>
           <li data-n="25" data-g="facimed"><b>La rigidez de la matriz extracelular regula la arquitectura y dinámica de la migración celular colectiva</b><span class="au"><strong>Patricio Canales Salgado</strong>, Daniel Navarro, José Schell, Catalina Soto, Bárbara Castro, Andrew Holle, Tsuyoshi Irashima, Pakorn Kanchanawong, Cristina Bertocchi, Andrea Ravasio</span><span>Facultad de Ciencias Médicas, Usach</span></li>
           <li data-n="26" data-g="fing"><b>Microencapsulación de isotiocianatos: Una estrategia de ingeniería para potenciar su uso como ingrediente promotor de la salud</b><span class="au"><strong>Yipsy Arozarena</strong>, Fernando Ortiz, Julián Quintero, Rubén Bustos, Pedro Alarcón-Zapata, Andrea Mahn</span><span>Facultad de Ingeniería, Usach</span></li>
           <li data-n="27" data-g="fing"><b>Modelación matemática de la trombogenesis en la orejuela izquierda</b><span class="au"><strong>Gonzalo Salfate Maldonado</strong>, Oscar Ruz, Ernesto Castillo, Jorge Pastene, Marcela Cruchaga</span><span>Facultad de Ingeniería, Usach</span></li>
@@ -391,33 +491,11 @@
   </div>
 </section>
 
-<section id="inscripcion" class="alt">
-  <div class="wrap">
-    <p class="kicker">Inscripción</p>
-    <h2>Preinscripción cerrada</h2>
-    <div class="reg">
-      <div>
-        <p class="lead">Gracias por el interés en la Jornada. La preinscripción ya está cerrada. Como los cupos son limitados,
-        especialmente en las mesas de trabajo de la tarde, la organización está revisando las solicitudes para asegurar
-        una conversación equilibrada entre ambas facultades y el sistema de salud.</p>
-        <ol class="steps">
-          <li><b>Preinscripción</b> cerrada.</li>
-          <li><b>Confirmación de inscripción</b> por correo el <b>viernes 11 de diciembre</b>.</li>
-          <li><b>Asiste</b> el martes 15 de diciembre desde las 08:30.</li>
-        </ol>
-      </div>
-      <div class="reg-box">
-        <p class="big">Confirmaciones el viernes 11 de diciembre</p>
-        <p>Revisa tu correo, incluida la carpeta de spam. Consultas: <a href="mailto:jicm@usach.cl" style="color:#fff">jicm@usach.cl</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="organizacion">
   <div class="wrap">
     <p class="kicker">Organización</p>
     <h2>Comité organizador</h2>
+    <figure class="teamphoto"><img src="img/jornada/organizadores.jpg" alt="Comité organizador de la Jornada" loading="lazy"></figure>
     <div class="org-grid">
       <div class="org">
         <div class="photo" data-initials="LM"><img src="img/organizadores/leo-medina.jpg" alt="Leo Medina" onerror="this.remove()"></div>
