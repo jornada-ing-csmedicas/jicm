@@ -207,7 +207,17 @@
   .qrbox span{font-weight:600;color:var(--navy);font-size:.92rem}
   .social{display:flex;flex-wrap:wrap;gap:10px}
   .social .kicker{width:100%}
-  .igembed{width:100%;max-width:360px;height:640px;border:1px solid var(--line);border-radius:12px;background:#fff;display:block}
+  .press{margin-top:56px}
+  .pressgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start;margin-top:8px}
+  @media(max-width:980px){.pressgrid{grid-template-columns:1fr 1fr}}
+  @media(max-width:640px){.pressgrid{grid-template-columns:1fr}}
+  .igembed{width:100%;height:600px;border:1px solid var(--line);border-radius:12px;background:#fff;display:block}
+  .news{display:flex;flex-direction:column;gap:10px;text-decoration:none;background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:12px;padding:24px}
+  .news:hover{border-color:var(--orange)}
+  .news .src{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+  .news h3{font-size:1.1rem;line-height:1.35}
+  .news p{color:var(--muted);font-size:.93rem}
+  .news .more{font-weight:700;color:var(--orange)}
   .ig{display:inline-flex;gap:10px;align-items:center;text-decoration:none;font-weight:600;font-size:.9rem;color:var(--navy);border:1.5px solid var(--line);border-radius:99px;padding:8px 16px;background:#fff}
   .ig:hover{border-color:var(--orange)}
   .winners{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:30px}
@@ -282,17 +292,24 @@
       Lo que surgió ese día es el punto de partida para seguir construyendo colaboraciones entre la ingeniería y las ciencias médicas en la Usach.</p>
       <p class="lead">Tu opinión nos ayuda a preparar la segunda versión. Responder la encuesta toma menos de 3 minutos.</p>
       <a class="btn btn-orange" href="https://docs.google.com/forms/d/e/1FAIpQLSfUteCj6Cr7DeNjCjVa8w-ZcriG8eNydonBL9rwlsuFPCYrJQ/viewform" target="_blank" rel="noopener">Responder la encuesta de salida</a>
-      <div class="social">
-        <p class="kicker" style="margin:30px 0 10px">La Jornada en redes</p>
-        <iframe class="igembed" src="https://www.instagram.com/reel/Dg_GvKev3G7/embed" title="Reel de la Jornada en Instagram" loading="lazy" allowtransparency="true" allowfullscreen scrolling="no"></iframe>
-        <a class="ig" href="https://www.instagram.com/share/GBWKbZUkD" target="_blank" rel="noopener"><span>Ver publicación en Instagram</span>↗</a>
-        <a class="ig" href="https://www.instagram.com/share/Dhnh_UV4I" target="_blank" rel="noopener"><span>Ver publicación en Instagram</span>↗</a>
-      </div>
     </div>
     <a class="qrbox" href="https://docs.google.com/forms/d/e/1FAIpQLSfUteCj6Cr7DeNjCjVa8w-ZcriG8eNydonBL9rwlsuFPCYrJQ/viewform" target="_blank" rel="noopener">
       <img src="img/jornada/qr-encuesta.png" alt="Código QR de la encuesta de salida">
       <span>Escanea para responder la encuesta</span>
     </a>
+  </div>
+  <div class="wrap press">
+    <p class="kicker">La Jornada en redes y prensa</p>
+    <div class="pressgrid">
+      <iframe class="igembed" src="https://www.instagram.com/reel/Dg_GvKev3G7/embed" title="Reel de la Jornada en Instagram" loading="lazy" allowtransparency="true" allowfullscreen scrolling="no"></iframe>
+      <iframe class="igembed" src="https://www.instagram.com/reel/DhBjoE5xK3q/embed" title="Segundo reel de la Jornada en Instagram" loading="lazy" allowtransparency="true" allowfullscreen scrolling="no"></iframe>
+      <a class="news" href="https://www.usach.cl/news/ingenieria-y-ciencias-medicas-usach-impulsan-colaboracion-para-abordar-desafios-del-sistema" target="_blank" rel="noopener">
+        <span class="src">Usach al Día · 18 de diciembre de 2026</span>
+        <h3>Ingeniería y Ciencias Médicas Usach impulsan colaboración para abordar desafíos del sistema de salud</h3>
+        <p>La nota institucional repasa la Primera Jornada: la apertura del Rector Pedro Palominos, el encuentro entre investigadores, estudiantes e instituciones del sector salud, y el objetivo de consolidar un espacio permanente de trabajo interdisciplinario en equidad, acceso y eficiencia en salud.</p>
+        <span class="more">Leer la nota completa ↗</span>
+      </a>
+    </div>
   </div>
 </section>
 
